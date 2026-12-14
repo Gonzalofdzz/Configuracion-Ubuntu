@@ -133,3 +133,7 @@ Corregir índices de menú: Alinear las opciones impresas por echo con los bloqu
 Revisar sintaxis Bash: Añadir el done faltante en panel_firewall.sh y eliminar el fi sobrante en panel_ip.sh.
 
 Encabezado Shebang: Agregar #!/bin/bash en la primera línea de adm_users_group.sh.
+
+Cambio 1 realizado en rama1
+
+PRUEBA RAMA1
