@@ -137,3 +137,5 @@ Encabezado Shebang: Agregar #!/bin/bash en la primera línea de adm_users_group.
 Cambio 1 realizado en rama1
 
 PRUEBA RAMA1
+
+Cambio 2 realizado en rama1
